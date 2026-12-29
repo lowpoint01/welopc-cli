@@ -1,0 +1,46 @@
+{
+  "name": "welopc-cli",
+  "version": "0.1.1",
+  "description": "WelOPC scenario pack installer for OpenClaw and agent workflows.",
+  "type": "module",
+  "bin": {
+    "cli": "bin/welopc.js",
+    "welopc": "bin/welopc.js",
+    "welopc-cli": "bin/welopc.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "keywords": [
+    "welopc",
+    "openclaw",
+    "agent",
+    "scenario-pack",
+    "aihot",
+    "selfmedia",
+    "opc"
+  ],
+  "author": "WelOPC",
+  "license": "MIT",
+  "homepage": "https://welopc.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lowpoint01/welopc-cli.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/lowpoint01/welopc-cli/issues"
+  }
+}
